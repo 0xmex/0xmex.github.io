@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to ravens-arma.github.io</title>
+<script>
+  // Old deep links (/ravens/..., /ravens-data/...) go to the same path at the new address.
+  var p = location.pathname;
+  if (/^\/ravens(-data)?(\/|$)/.test(p)) location.replace("https://ravens-arma.github.io" + p + location.search + location.hash);
+</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem}</style>
+</head>
+<body>
+<h1>Not found</h1>
+<p>Ravens moved to <a href="https://ravens-arma.github.io/ravens/">ravens-arma.github.io/ravens</a>.</p>
+</body>
+</html>
